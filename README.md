@@ -1,0 +1,6 @@
+![aye](https://github.com/user-attachments/assets/2f769887-1548-4ef4-9a88-4c385393bfc9)
+![bana](https://github.com/user-attachments/assets/57f03295-a6f4-421d-b12f-3c34fcef3906)
+![dayn](https://github.com/user-attachments/assets/d3315538-3cff-4146-8d94-6bc5ec9262ac)
+![lisi](https://github.com/user-attachments/assets/d8624713-9368-417a-8d3f-801d8fc20e4a)
+![mark](https://github.com/user-attachments/assets/56a487ee-5507-4df8-b827-fee8bfb98035)
+![pidor](https://github.com/user-attachments/assets/6bea4dc8-5aea-4a58-b19e-c893ca8ce667)
